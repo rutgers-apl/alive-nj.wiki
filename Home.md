@@ -10,6 +10,8 @@ Several options are described by the [LLVM Language Reference](http://llvm.org/d
 
 The encoding `pldi2015` reflects the semantics of Alive described in the original paper from PLDI 2015. Since then, we have come to [consider these semantics incorrect](https://compilersatrutgers.wordpress.com/2017/05/24/llvms-shifty-semantics/).
 
+The encoding `poisononly` is our interpretation of the semantics proposed by Lee, et. al., in [“Taming Undefined Behavior in LLVM”](http://www.cs.utah.edu/~regehr/papers/undef-pldi17.pdf) (PLDI 2017). This effectively replaces `undef` with `poison` and adds the `freeze` instruction.
+
 <table>
 <tr>
 <th>Encoding</th>
